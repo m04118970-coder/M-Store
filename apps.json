@@ -1,0 +1,61 @@
+[
+  {
+    "name": "MiniChat",
+    "subtitle": "Мессенджер",
+    "description": "Лёгкий мессенджер M-семьи: чаты, личные сообщения, файлы, голосовые и уведомления.",
+    "icon": "💬",
+    "version": "1.0",
+    "platform": "Android / Web / iOS",
+    "download_url": "",
+    "page_url": "https://minichat.pythonanywhere.com/",
+    "in_dev": false
+  },
+  {
+    "name": "M-Animator",
+    "subtitle": "Анимации",
+    "description": "Просмотр и работа с анимациями. Файлы проекта и APK раздаются через Яндекс Диск.",
+    "icon": "🎬",
+    "version": "debug",
+    "platform": "Android",
+    "download_url": "https://yadi.sk/d/qMAGhgnNn0gzVA",
+    "page_url": "",
+    "in_dev": false,
+    "data_download_urls": [
+      "https://disk.yandex.ru/d/ljbaLmT0kd92gA",
+      "https://disk.yandex.ru/d/qyjzsc2cK9FcFQ"
+    ]
+  },
+  {
+    "name": "M-Music",
+    "subtitle": "Музыка и звук",
+    "description": "Плеер/работа со звуком в M-семье (M-Music / M-Sound).",
+    "icon": "🎵",
+    "version": "",
+    "platform": "Android",
+    "download_url": "",
+    "page_url": "",
+    "in_dev": false
+  },
+  {
+    "name": "M-Sprite",
+    "subtitle": "Спрайты",
+    "description": "Инструмент для работы со спрайтами.",
+    "icon": "🖼️",
+    "version": "",
+    "platform": "Android",
+    "download_url": "",
+    "page_url": "",
+    "in_dev": false
+  },
+  {
+    "name": "M-Video",
+    "subtitle": "Видео",
+    "description": "Видео-проект M-семьи. Сейчас в разработке.",
+    "icon": "🎥",
+    "version": "",
+    "platform": "Android",
+    "download_url": "",
+    "page_url": "",
+    "in_dev": true
+  }
+]
