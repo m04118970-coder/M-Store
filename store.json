@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Фикс: decodeAny is not defined (проверка обновлений)"
+  "changelog": "При каждом запуске обновление каталога с анимацией (скелетоны)"
 }
