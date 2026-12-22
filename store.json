@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Версия в настройках, фикс проверки обновлений, новая иконка M-Installer"
+  "changelog": "Фикс проверки обновлений (кнопка Проверить теперь работает)"
 }
