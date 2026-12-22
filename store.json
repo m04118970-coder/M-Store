@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 12,
-  "versionName": "1.11",
+  "versionCode": 13,
+  "versionName": "1.12",
   "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Если проект установлен — показывается кнопка Обновить"
+  "changelog": "Фикс определения установленных приложений (QUERY_ALL_PACKAGES)"
 }
