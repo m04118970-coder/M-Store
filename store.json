@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Фикс зависания на запуске (потерянная функция applyTheme)"
+  "changelog": "Фикс: decodeAny is not defined (проверка обновлений)"
 }
