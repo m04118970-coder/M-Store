@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Иконки, фикс загрузки каталога, авто-проверка обновлений"
+  "changelog": "Фикс: каталог не загружался (DEFAULT_APPS_URL), иконки и шапка"
 }
