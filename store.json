@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Красивое окно обновлений, скелетоны загрузки, кнопка проверки в настройках"
+  "changelog": "Фикс кнопки Проверить (прогресс/результат), быстрый показ каталога"
 }
