@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 13,
-  "versionName": "1.12",
+  "versionCode": 14,
+  "versionName": "1.13",
   "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Фикс определения установленных приложений (QUERY_ALL_PACKAGES)"
+  "changelog": "Скачивание с прогрессом без перезапуска; данные M-Store: скачать или удалить; «Последняя версия» без ложных обновлений"
 }
