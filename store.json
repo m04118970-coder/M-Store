@@ -1,7 +1,7 @@
 {
   "name": "M-Store",
-  "versionCode": 15,
-  "versionName": "1.14",
-  "apk_url": "https://yadi.sk/d/8f2pL4rIX56i-g",
-  "changelog": "Данные: кнопка Обновить + Удалить; обновление даты только когда есть новая версия"
+  "versionCode": 16,
+  "versionName": "1.15",
+  "apk_url": "https://yadi.sk/d/QUNqvK7ZW4HmhA",
+  "changelog": "Фикс: скачивание данных data-проектов (M-Animator Data) работает корректно."
 }
